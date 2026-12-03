@@ -1,20 +1,21 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&text=ADAM.exe&fontSize=65&fontColor=ffffff&color=0:000000,50:101010,100:001b12&stroke=00ff99&strokeWidth=1&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&text=EL%20MONTIF&fontSize=65&fontColor=ffffff&color=0:000000,50:101010,100:001b12&stroke=00ff99&strokeWidth=1&animation=fadeIn" width="100%" />
 
 <br/>
 
-<code>INDEPENDENT MIND · DIGITAL ARCHITECT · FULL-STACK DEVELOPER</code>
+<code>FULL-STACK DEVELOPER · DIGITAL CREATOR · TECH ENTHUSIAST</code>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=500&lines=Initializing+Adam.exe...;Building+things+that+matter.;Design+is+intelligence+made+visible.;System+online." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=14&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=500&lines=Initializing+El+Montif...;Discord+Bot+Developer.;Frontend+Experience+Creator.;Building+Beyond+Limits." />
 
-<br/>
+<br/><br/>
 
-[ `GITHUB` ](https://github.com/azaxxit7) ·
-[ `CONTACT` ](mailto: xmonif2@gmail.com)
+<a href="https://github.com/montif7">
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00ff99" />
+</a>
 
 </div>
 
@@ -23,84 +24,107 @@
 ### `// 01 — IDENTITY`
 
 ```yaml
-identity:
-  name: Adam
-  designation: Full-Stack Developer
-  classification: Independent Creator
-  environment: Digital
-  philosophy: "Less noise. More substance."
-  current_state: Building
+name: El Montif
+role: Full-Stack Developer
+specialization:
+  - Discord Bot Development
+  - Frontend Development
+  - UI/UX Design
+
+mindset: "Think. Create. Improve."
+status: Always Building
 ```
 
-I create digital experiences where functionality meets aesthetics.
+I build digital experiences, Discord automation systems, and modern web interfaces.
 
-Interested in the architecture behind websites, the details behind interfaces, and the process of turning concepts into real products.
+I enjoy experimenting with new technologies, exploring creative ideas, and turning concepts into functional projects.
 
-I believe good work speaks louder than promises.
-
-### `// 02 — CORE SYSTEM`
+### `// 02 — DEVELOPMENT ARSENAL`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python&theme=dark" />
+**WEB DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs&theme=dark" />
+
+<br/><br/>
+
+**DISCORD & AUTOMATION**
+
+<img src="https://skillicons.dev/icons?i=discordjs,nodejs,mongodb,python&theme=dark" />
+
+<br/><br/>
+
+**TOOLS & DESIGN**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
 
 </div>
 
+### `// 03 — CORE CAPABILITIES`
+
 ```js
-const core = {
-  frontend: ["HTML", "CSS", "JavaScript", "React"],
-  backend: ["Node.js", "Python"],
-  interests: [
-    "Web Architecture",
+const capabilities = {
+  development: [
+    "Discord Bots",
+    "Discord.js",
+    "Frontend Development",
+    "Responsive Websites",
+    "JavaScript",
+    "Node.js"
+  ],
+
+  creative: [
     "UI / UX Design",
-    "Creative Development"
+    "Web Design",
+    "Brand Identity",
+    "Digital Experiences"
+  ],
+
+  exploring: [
+    "REST APIs",
+    "MongoDB",
+    "Python",
+    "Git & GitHub"
   ]
 };
 ```
 
-### `// 03 — PROJECT ARCHIVE`
-
-<div align="center">
-
-| PROJECT | CLASSIFICATION |
-|:---|:---|
-| `PROJECT_001` | Web Applications |
-| `PROJECT_002` | Digital Experiences |
-| `PROJECT_003` | Creative Experiments |
-
-</div>
-
-> Some projects are still under development. More coming soon.
-
-### `// 04 — SYSTEM LOGS`
+### `// 04 — PROJECT ARCHIVE`
 
 ```text
-[ ONLINE ]     Learning new technologies
-[ ACTIVE ]     Building digital products
-[ RUNNING ]    Improving development skills
-[ ONGOING ]    Exploring creative possibilities
+[ PROJECT_001 ] Discord Bots & Automation
+[ PROJECT_002 ] Modern Website Interfaces
+[ PROJECT_003 ] Digital Brand Experiences
+[ PROJECT_004 ] Personal Experiments
 ```
 
-### `// 05 — CONNECTION`
+More projects are currently in development.
+
+### `// 05 — SYSTEM ACTIVITY`
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=000000&color=00ff99&line=00ff99&point=ffffff&area=true&hide_border=true" width="100%" />
+
+### `// 06 — CONNECTION PROTOCOL`
 
 <div align="center">
 
-**Not here to compete with everyone. Here to create something different.**
+**Ideas are nothing without execution.**
 
 <br/>
 
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/ACCESS_GITHUB-000000?style=for-the-badge&logo=github&logoColor=00ff99&labelColor=000000" />
+<img src="https://img.shields.io/badge/ACCESS_GITHUB-000000?style=for-the-badge&logo=github&logoColor=00ff99" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/ESTABLISH_CONTACT-000000?style=for-the-badge&logo=gmail&logoColor=00ff99&labelColor=000000" />
+<a href="mailto:xmontif2@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT-000000?style=for-the-badge&logo=gmail&logoColor=00ff99" />
 </a>
 
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:001b12&height=2&section=footer" width="100%" />
 
-<sub>ADAM.exe · ALL SYSTEMS OPERATIONAL · © 2026</sub>
+<sub>EL MONTIF © 2026 — BUILT DIFFERENT.</sub>
 
 </div>
